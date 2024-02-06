@@ -19,7 +19,7 @@ PyRedEngine is a small and performant engine made with pygame used for getting s
 
 3. Alternatively, you can clone the template repository
 
-4. Open config.json and configure settings for the project. Make sure to provide a .png for the window-icon-path.
+4. Open config.json and configure settings for the project.
 
     ```json
     {
@@ -36,7 +36,6 @@ PyRedEngine is a small and performant engine made with pygame used for getting s
     }
     ```
     
-5. Create your first scene using the `
     
 
 
