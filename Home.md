@@ -25,18 +25,18 @@ Don't take this project too seriously as this was intended for use with all my m
 4. Open config.json and configure settings for the project.
 
     ```json
-    {
-        "app": {
-            "settings": {
-                "resolution": "1280x720",
-                "v-sync": 0,
-                "max-fps": 60,
-                "window-title-name": "",
-                "window-icon-path": "",
-                "start-scene": ""
-            }
+ {
+    "app": {
+        "settings": {
+            "resolution": "1280x720",
+            "v-sync": 0,
+            "max-fps": 60,
+            "window-title-name": "Template Window",
+            "window-icon-path": "",
+            "start-scene": "example_scene"
         }
     }
+}
     ```
     
     
