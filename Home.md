@@ -3,6 +3,8 @@
 
 PyRedEngine is a small and performant engine made with pygame used for getting small games up and running quickly with little coding experience, useful for prototyping menu's or simple game mechanics for larger systems like unity or unreal games.
 
+Don't take this project too seriously as this was intended for use with all my mini pygame projects.
+
 ## Installation
 
 1. Install the engine from PyPi/Pip
